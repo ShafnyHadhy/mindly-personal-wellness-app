@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="off_white">#FBFCFD</color>
+    <color name="primary">#c5dbe1</color>
+    <color name="primary_dark">#9fbfc8</color>
+    <color name="accent">#7fb3c6</color>
+    <color name="textPrimary">#25303a</color>
+    <color name="soft_blue_gray">#E6F1F3</color>
+    <color name="cool_gray">#9AA5AD</color>
+    <color name="muted">#6B7D86</color>
+    <color name="mood_happy">#FFF59D</color>
+    <color name="mood_sad">#90CAF9</color>
+    <color name="mood_angry">#EF9A9A</color>
+    <color name="mood_neutral">#E0E0E0</color>
+    <color name="mood_sleepy">#CE93D8</color>
+</resources>
